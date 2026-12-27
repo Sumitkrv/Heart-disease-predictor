@@ -84,7 +84,7 @@ The system was trained and evaluated using multiple models:
 ## ▶️ Run Locally
 
 ```bash
-pip install -r requirements.txt
+pip install -r requirement.txt
 streamlit run app.py
 ```
 
